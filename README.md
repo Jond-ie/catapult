@@ -11,7 +11,7 @@ Catapult swaps the iOS Home Screen for Trebuchet, the one from LineageOS. Everyt
 ![iOS 15–18](https://img.shields.io/badge/iOS-15–18-555)
 ![Jailbreak](https://img.shields.io/badge/rootless-.deb-555)
 
-**[Website](https://jond-ie.github.io/repo/catapult/)** · **[Download](../../releases)** · **[Sileo repo](https://jond-ie.github.io/repo)** · **[Report a bug](../../issues)** · **[X @Jond_ie](https://x.com/Jond_ie)**
+**[Website](https://jond-ie.github.io/repo/catapult/)** · **[Download](../../releases)** · **[Sileo repo](https://jond-ie.github.io/repo)** · **[Report a bug](../../issues)** · **[Discord](https://discord.gg/PGwp7q2xW2)** · **[X @Jond_ie](https://x.com/Jond_ie)**
 
 <img src="screenshots/home.png" width="32%"> <img src="screenshots/drawer.png" width="32%"> <img src="screenshots/search.png" width="32%">
 <img src="screenshots/shortcuts.png" width="32%"> <img src="screenshots/edit.png" width="32%"> <img src="screenshots/settings.png" width="32%">
@@ -42,7 +42,7 @@ Add **`https://jond-ie.github.io/repo`** in Sileo or Zebra and search **Catapult
 **[Everything it can do, tested phones and questions →](https://jond-ie.github.io/repo/catapult/)**
 
 ## Bugs and ideas
-Open an **[issue](../../issues)** with your iPhone, iOS version and what happened.
+Open an **[issue](../../issues)** with your iPhone, iOS version and what happened. Questions go in #help on the [Discord](https://discord.gg/PGwp7q2xW2).
 
 ---
 
